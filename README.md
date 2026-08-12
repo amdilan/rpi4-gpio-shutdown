@@ -1,4 +1,6 @@
 ## rpi4-gpio-shutdown
+Simple systemd service that runs command "sudo shutdown now" after holding the corresponding button for 3 seconds. \
+\
 Hardware: Raspberry Pi 4 Model B \
 OS: DietPi v10.6.x \
 Python: 3.13 \
